@@ -3,3 +3,4 @@ uploads/medicines/*
 !uploads/prescriptions/.gitkeep
 !uploads/medicines/.gitkeep
 create_admin.php
+!uploads/prescriptions/.htaccess

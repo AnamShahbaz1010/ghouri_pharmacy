@@ -7,7 +7,6 @@ include 'includes/navbar.php';
 <div class="container mt-5">
     <h1>Welcome to Ghouri Pharmacy</h1>
     <p>Your trusted online pharmacy.</p>
-    <a href="#" class="btn btn-green">Test Button</a>
 </div>
 <section class="hero">
     <i class="fa-solid fa-leaf leaf leaf-1"></i>
