@@ -43,7 +43,9 @@ include 'includes/navbar.php';
 ?>
 
 <div class="container mt-4 mb-5">
-    <a href="my_orders.php" class="text-decoration-none">&larr; Back to my orders</a>
+    <a href="my_orders.php" class="btn btn-outline-green btn-sm rounded-pill px-3">
+    <i class="fa-solid fa-arrow-left me-2"></i>Back to My Orders
+</a>
 
     <?php if (!$order): ?>
         <div class="alert alert-warning mt-3">Order not found.</div>

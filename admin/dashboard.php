@@ -75,7 +75,7 @@ include 'includes/admin_header.php';
             <div class="card-body">
                 <div class="text-muted small">Orders to Process</div>
                 <div class="fs-3 fw-bold" style="color: var(--dark-green);"><?php echo $pendingOrders; ?></div>
-                <a href="orders.php" class="small text-decoration-none">View orders</a>
+                <a href="orders.php" class="btn btn-green btn-sm rounded-pill px-3 mt-2">View orders</a>
             </div>
         </div>
     </div>
@@ -85,7 +85,7 @@ include 'includes/admin_header.php';
                 <div class="text-muted small">Prescriptions to Review</div>
                 <div class="fs-3 fw-bold <?php echo $pendingRx > 0 ? 'text-warning' : ''; ?>"
                      <?php echo $pendingRx > 0 ? '' : 'style="color: var(--dark-green);"'; ?>><?php echo $pendingRx; ?></div>
-                <a href="prescriptions.php" class="small text-decoration-none">Review now</a>
+                <a href="prescriptions.php" class="btn btn-green btn-sm rounded-pill px-3 mt-2">Review now</a>
             </div>
         </div>
     </div>
